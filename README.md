@@ -1,4 +1,4 @@
-# 💫 About Me:
+Hi, I'm Valiyev Abduvosid <img src="./hello.gif">
 🌱 I’m currently learning: Next.js, Typescript<br>📫 How to reach me: https://t.me/Valiyev_0915
 
 
