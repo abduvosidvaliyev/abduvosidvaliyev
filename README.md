@@ -1,4 +1,4 @@
-<h1>Hi, I'm Valiyev Abduvosid <img src="./hello.gif" style="width: 20px; height: 20px;"> </h1> <br><br>
+<h1>Hi, I'm Valiyev Abduvosid <img src="./hello.gif" style="width: 50px; height: 50px;"> </h1> <br>
 🌱 I’m currently learning: Next.js, Typescript<br>📫 How to reach me: https://t.me/Valiyev_0915
 
 
