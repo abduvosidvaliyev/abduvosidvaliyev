@@ -6,8 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Frontend+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Reality;Always+Learning+Something+New" alt="Typing SVG" />
 </a>
 
-<br/>
-
 [![Telegram](https://img.shields.io/badge/Telegram-00BFFF?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Valiyev_0915)
 [![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abduvosidvaliyev)
 
@@ -71,7 +69,7 @@ Zamonaviy, qulay va interaktiv web-ilovalar yaratishga qiziqaman. Asosan React e
 
 ## 🚀 Featured Projects
 
-<div align="center">
+<div>
 
 ### 01. Authly
 
@@ -101,16 +99,15 @@ Real-time video uchrashuvlar o‘tkazish va boshqarish uchun web-platforma. Kuti
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abduvosidvaliyev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img src="https://github-readme-stats.vercel.app/api?username=abduvosidvaliyev&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abduvosidvaliyev&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abduvosidvaliyev&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=abduvosidvaliyev&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=abduvosidvaliyev&theme=tokyonight&hide_border=true" width="70%" />
 
 </div>
-
 ---
 
 ## 🐍 Contribution Activity
