@@ -102,7 +102,7 @@ Real-time video uchrashuvlar o‘tkazish va boshqarish uchun web-platforma. Kuti
 <div align="center">
 
 <img src="./profile/stats.svg" width="49%" height="230" />
-<img src="./profile/top-langs.svg" width="49%" height="230" />
+<img src="./profile/top-langs.svg" width="49%" height="200" />
 
 <br/><br/>
 
