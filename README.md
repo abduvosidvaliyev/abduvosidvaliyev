@@ -97,16 +97,19 @@ Real-time video uchrashuvlar o‘tkazish va boshqarish uchun web-platforma. Kuti
 
 ## 📊 GitHub Statistics
 
+## 📊 GitHub Statistics
+
 <div align="center">
 
-<img src="./profile/stats.svg" width="49%" />
-<img src="./profile/top-langs.svg" width="49%" />
+<img src="./profile/stats.svg" width="49%" height="230" />
+<img src="./profile/top-langs.svg" width="49%" height="230" />
 
 <br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=abduvosidvaliyev&theme=tokyonight&hide_border=true" width="70%" />
 
 </div>
+
 ---
 
 ## 🐍 Contribution Activity
