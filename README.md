@@ -1,8 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09001f,50:32105c,100:0077ff&height=150&section=header&text=VALIYEV%20ABDuvosid&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Frontend%20Developer&descAlignY=58&descSize=18" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&height=35&width=600&lines=Frontend+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Reality;Always+Learning+Something+New" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09001f,50:32105c,100:0077ff&height=200&section=header&text=Valiyev%20Abduuvosid&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Frontend%20Developer&descAlignY=55&descSize=18" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Frontend+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Reality;Always+Learning+Something+New" alt="Typing SVG" />
 
 <br/>
 
