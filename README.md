@@ -99,9 +99,8 @@ Real-time video uchrashuvlar o‘tkazish va boshqarish uchun web-platforma. Kuti
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=abduvosidvaliyev&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abduvosidvaliyev&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
+<img src="./profile/stats.svg" width="49%" />
+<img src="./profile/top-langs.svg" width="49%" />
 
 <br/><br/>
 
@@ -114,7 +113,7 @@ Real-time video uchrashuvlar o‘tkazish va boshqarish uchun web-platforma. Kuti
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/abduvosidvaliyev/abduvosidvaliyev/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation" />
+<img src="https://raw.githubusercontent.com/abduvosidvaliyev/abduvosidvaliyev/output/github-contribution-grid-snake-dark.svg" width="100%" />
 
 </div>
 
